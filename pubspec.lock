@@ -189,10 +189,10 @@ packages:
     dependency: transitive
     description:
       name: clock
-      sha256: fddb70d9b5277016c77a80201021d40a2247104d9f4aa7bab7157b7e3f05b84b
+      sha256: e51d50bca3217c9a9fa2b41a30e4a38971133f5f9ec7a3d57bae095007f1d28e
       url: "https://pub.dev"
     source: hosted
-    version: "1.1.2"
+    version: "1.1.3"
   cloud_firestore:
     dependency: "direct main"
     description:
@@ -277,34 +277,42 @@ packages:
     dependency: "direct main"
     description:
       name: credential_manager
-      sha256: "1854934f55fbb15d8ee5ebd54b10e282d2ec8d79d36884634e90cb4eda0a6442"
+      sha256: eab594e63c457c1d5f319eb89d703cfa298fe0764f37c4367f51d3d4fe4b1321
       url: "https://pub.dev"
     source: hosted
-    version: "3.0.1"
+    version: "5.1.0"
   credential_manager_android:
     dependency: transitive
     description:
       name: credential_manager_android
-      sha256: "9337fdc52aa53532beee55d15f4ec26e8e47767030e73a75bb1d3637eb8ac6ac"
+      sha256: "043743f3a9ca565a554fe879376c5bab0bba038a180dc462e6fa75d13cb20931"
       url: "https://pub.dev"
     source: hosted
-    version: "3.0.1"
+    version: "4.1.0"
   credential_manager_ios:
     dependency: transitive
     description:
       name: credential_manager_ios
-      sha256: "01a078276532f7d2476bbe72e5c4a10f35b6d60ae7c25f9168bee5b936027773"
+      sha256: "54bddf9355c421b5613456d6532cca9139e35c20fe35effdf12aa4729cf805f8"
       url: "https://pub.dev"
     source: hosted
-    version: "3.0.1"
+    version: "4.0.0"
   credential_manager_platform_interface:
     dependency: transitive
     description:
       name: credential_manager_platform_interface
-      sha256: e36781cc73dee360853275cd2fc7a535305d7368b5c3c7be7fb38f4be6bec3e7
+      sha256: "318a17a77febc25f531370944d5f02186b20ab869b1bee2fbd93ca8b8edcb93e"
       url: "https://pub.dev"
     source: hosted
-    version: "2.0.8"
+    version: "4.0.0"
+  credential_manager_web:
+    dependency: transitive
+    description:
+      name: credential_manager_web
+      sha256: fa30afd4a0ec4189259fdaf84feeee8b8411ceaaa3472a3f3d601cf860793be8
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.3.0"
   cross_file:
     dependency: transitive
     description:
@@ -813,6 +821,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.1.0"
+  listen:
+    dependency: transitive
+    description:
+      name: listen
+      sha256: "47501a08016a43fcad79252439d723f50f14f88fa7bfd8a177e0a417e5c9e1f2"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.1"
   loading_indicator_m3e:
     dependency: transitive
     description:
@@ -1334,10 +1350,10 @@ packages:
     dependency: transitive
     description:
       name: stack_trace
-      sha256: "8b27215b45d22309b5cddda1aa2b19bdfec9df0e765f2de506401c071d38d1b1"
+      sha256: "277654b3034d17ac6f9f1cb5595db011b1d5d41e8806866db28e0abaa101c490"
       url: "https://pub.dev"
     source: hosted
-    version: "1.12.1"
+    version: "1.12.2"
   stream_channel:
     dependency: transitive
     description:
@@ -1382,10 +1398,10 @@ packages:
     dependency: transitive
     description:
       name: test_api
-      sha256: "2a122cbe059f8b610d3a5415f42e255b6c17b1f21eee1d960f31080237fb4f11"
+      sha256: "0a10344e901e5b2e63819567951cb6a06673ed6b84f40462188ff5a0c41f371f"
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.12"
+    version: "0.7.14"
   toolbar_m3e:
     dependency: transitive
     description:
